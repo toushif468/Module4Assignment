@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tousif | Premium Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">Tousif.Dev</div>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#" class="hover:text-blue-600 transition">Home</a></li>
+                <li><a href="#about" class="hover:text-blue-600 transition">About Me</a></li>
+                <li><a href="#portfolio" class="hover:text-blue-600 transition">Portfolio</a></li>
+                <li><a href="#services" class="hover:text-blue-600 transition">Services</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
+            </ul>
+            <div class="md:hidden text-2xl">☰</div>
+        </div>
+    </nav>
+
+    <header class="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center justify-between">
+        <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0">
+            <h1 class="text-5xl font-extrabold mb-4">Hi, I'm <span class="text-blue-600">Tousif</span></h1>
+            <p class="text-lg text-gray-600 mb-6">A Junior Full-Stack Developer specializing in MERN stack and
+                TypeScript. I build scalable web applications with clean code.</p>
+            <button
+                class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition shadow-lg">
+                Hire Me
+            </button>
+        </div>
+        <div class="md:w-1/3">
+            <div
+                class="w-64 h-64 mx-auto rounded-full border-8 border-blue-100 flex items-center justify-center overflow-hidden shadow-2xl">
+                <img src="./image/myphoto.png" alt="Profile of Tousif" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="bg-blue-50 py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-10">Main Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold mb-2">Web Development</h3>
+                    <p class="text-gray-500">Creating responsive MERN stack applications.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h3 class="text-xl font-bold mb-2">App Design</h3>
+                    <p class="text-gray-500">Modern UI/UX design with Figma and Tailwind.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="text-xl font-bold mb-2">API Integration</h3>
+                    <p class="text-gray-500">Building robust Backends with Node.js and Express.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-center mb-12">My Projects</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p1.webp" alt="Course Dashboard" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Coursue Dashboard</h3>
+                        <p class="text-gray-600 text-sm mb-4">An interactive e-learning dashboard for tracking skills
+                            and mentors.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p2.webp" alt="Digital Skills" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Educ Learning Hub</h3>
+                        <p class="text-gray-600 text-sm mb-4">A high-conversion landing page for digital skill
+                            acquisition.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p3.webp" alt="Management App" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Businesment Pro</h3>
+                        <p class="text-gray-600 text-sm mb-4">A business management tool for effective team and growth
+                            tracking.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p4.webp" alt="Reforestation Project" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Eco Reforest</h3>
+                        <p class="text-gray-600 text-sm mb-4">A environmental sustainability proposal and monitoring
+                            platform.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p5.webp" alt="AI Report Gen" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">AI Report Generator</h3>
+                        <p class="text-gray-600 text-sm mb-4">Generating editable project reports using AI and voice
+                            commands.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                <img src="./image/p6.webp" alt="Construction Site" class="w-full h-56 object-cover object-top">
+                <div class="p-6 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Modern Construction</h3>
+                        <p class="text-gray-600 text-sm mb-4">A trusted service provider portal for construction and
+                            architecture.</p>
+                    </div>
+                    <button class="text-blue-600 font-semibold hover:underline self-start">View Project →</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 text-center">
+        <p>&copy; 2026 Tousif Muktashid Hasan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
